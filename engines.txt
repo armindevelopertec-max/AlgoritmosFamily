@@ -1,0 +1,47 @@
+# Motores (Engines): Sinergia de Familias de Algoritmos
+
+Un "Engine" o Motor no es un solo algoritmo, sino una arquitectura compleja que orquesta múltiples familias de algoritmos para resolver un problema sistémico.
+
+## 1. Motores de Búsqueda (Search Engines)
+*Ejemplos: Google, Bing, DuckDuckGo*
+- **Grafos:** PageRank para medir relevancia.
+- **Búsqueda:** BFS/DFS para web crawling (rastreo).
+- **IA:** Procesamiento de Lenguaje Natural (Transformers) para entender la intención.
+- **Compresión:** Inverted Indexing para almacenar billones de páginas de forma eficiente.
+- **Criptografía:** SHA-256 para verificar la integridad de los datos.
+
+## 2. Motores de Videojuegos (Game Engines)
+*Ejemplos: Unreal Engine, Unity*
+- **Matemáticos:** Álgebra lineal y FFT para gráficos y sonido.
+- **Búsqueda:** A* para el movimiento de personajes (Pathfinding).
+- **IA:** Máquinas de estado y Árboles de Decisión para la lógica de enemigos.
+- **Optimización:** PSO y Genéticos para optimizar el rendimiento de recursos.
+- **Física:** Algoritmos matemáticos de integración para colisiones y gravedad.
+
+## 3. Motores de Recomendación (Recommendation Engines)
+*Ejemplos: Netflix, Spotify, Amazon*
+- **IA:** Clustering (K-Means) para agrupar usuarios similares.
+- **Probabilísticos:** Filtros de Bloom para no recomendar algo que ya viste.
+- **Modernos:** Transformers y Atención para predecir tu próximo interés.
+- **Matemáticos:** Descomposición de matrices (SVD) para encontrar patrones ocultos.
+
+## 4. Motores de Base de Datos (Database Engines)
+*Ejemplos: MySQL, PostgreSQL, MongoDB*
+- **Búsqueda:** Árboles B+ y Hash Tables para encontrar datos en milisegundos.
+- **Criptografía:** AES para el cifrado de datos en reposo.
+- **Compresión:** LZW y RLE para ahorrar espacio en disco.
+- **Optimización:** Simplex y otros para decidir el "Plan de Ejecución" más rápido.
+
+## 5. Motores de Ajedrez e IA (Game AI Engines)
+*Ejemplos: Stockfish, AlphaZero*
+- **Búsqueda:** Minimax con poda Alfa-Beta (Búsqueda en árboles).
+- **IA:** Redes Neuronales para evaluar la posición del tablero.
+- **Optimización:** Algoritmos para ajustar los parámetros de evaluación.
+- **Probabilísticos:** Monte Carlo Tree Search (MCTS) para explorar jugadas futuras.
+
+## 6. Motores de Navegación y Mapas (Routing Engines)
+*Ejemplos: Google Maps, Waze*
+- **Grafos:** Dijkstra y A* para la ruta más corta.
+- **Probabilísticos:** Estimación de tráfico basada en datos históricos (Monte Carlo).
+- **Modernos:** MapReduce para procesar datos de tráfico de millones de usuarios en tiempo real.
+- **IA:** Redes neuronales para predecir tiempos de llegada (ETA).

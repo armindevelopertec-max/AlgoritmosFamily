@@ -1,0 +1,64 @@
+# Lista de Algoritmos
+
+## Búsqueda
+- Búsqueda Lineal
+- Búsqueda Binaria
+- Búsqueda en Profundidad (DFS)
+- Búsqueda en Anchura (BFS)
+- Búsqueda A*
+
+## Ordenamiento
+- Quick Sort
+- Merge Sort
+- Heap Sort
+- Bubble Sort
+- Insertion Sort
+- Selection Sort
+
+## Grafos
+- Dijkstra (Camino más corto)
+- Kruskal (Árbol de expansión mínima)
+- Prim (Árbol de expansión mínima)
+- Bellman-Ford
+- Floyd-Warshall
+
+## Matemáticos
+- Algoritmo de Euclides (MCD)
+- Criba de Eratóstenes (Números primos)
+- Exponenciación Rápida
+- Transformada Rápida de Fourier (FFT)
+
+## Criptográficos
+- AES (Advanced Encryption Standard)
+- RSA (Rivest-Shamir-Adleman)
+- SHA-256 (Secure Hash Algorithm)
+- Diffie-Hellman (Intercambio de claves)
+
+## Compresión
+- Codificación Huffman
+- Lempel-Ziv-Welch (LZW)
+- Run-Length Encoding (RLE)
+
+## Probabilísticos
+- Algoritmo de Monte Carlo
+- Algoritmo de Las Vegas
+- Filtro de Bloom
+
+## Optimización
+- Algoritmos Genéticos
+- Recocido Simulado (Simulated Annealing)
+- Optimización por Enjambre de Partículas (PSO)
+- Programación Lineal (Simplex)
+
+## Inteligencia Artificial
+- Redes Neuronales Artificiales
+- Máquinas de Soporte Vectorial (SVM)
+- K-Means (Clustering)
+- Árboles de Decisión
+- Q-Learning (Aprendizaje por Refuerzo)
+
+## Modernos
+- PageRank (Google)
+- MapReduce
+- Algoritmos de Aprendizaje Profundo (Transformers, CNN, RNN)
+- Algoritmos Cuánticos (Shor, Grover)
